@@ -31,4 +31,40 @@ Install dependency:
 pip install pygame
 ```
 
-### Can be downloaded from Release tab.
+To run:
+
+```bash
+python moveShoot.py
+```
+
+### * Can be downloaded from Release tab.
+
+## Controls
+
+- W,A,S,D (or) Arrow Keys : Move
+- Mouse                   : Aim
+- Space                   : Shoot
+
+## Gameplay
+
+- Players spawn in a small arena with fixed walls and cover
+- Each player has 100 HP
+- Bullets deal damage on hit
+- The last player alive wins
+- After the match ends, the game shows the winner and returns to the menu automatically
+
+## Notes
+
+- This is designed for local network play
+- All players should be on the same network for joining to work properly
+- The room code is generated from the host’s local IP address
+
+## Future Improvements
+
+- Power-ups
+- Sound effects
+- Better map variety
+- Match timer
+- Score tracking
+- Online relay support
+
